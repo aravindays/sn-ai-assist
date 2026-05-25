@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="x_680668_snow_as_0_u_ai_summary" label="AI summary" language="en" table="incident">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>x_680668_snow_as_0_u_ai_summary</element>
+            <help/>
+            <hint/>
+            <label>AI summary</label>
+            <language>en</language>
+            <name>incident</name>
+            <plural>AI summaries</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-18 14:07:18</sys_created_on>
+            <sys_id>637260b383fc43106e79c296feaad3d6</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>AI summary</sys_name>
+            <sys_package display_value="x_680668_snow_as_0" source="x_680668_snow_as_0">ee6122af833003106e79c296feaad306</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="x_680668_snow_as_0">ee6122af833003106e79c296feaad306</sys_scope>
+            <sys_update_name>sys_documentation_incident_x_680668_snow_as_0_u_ai_summary_en</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-18 14:07:18</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

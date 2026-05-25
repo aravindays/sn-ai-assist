@@ -1,0 +1,38 @@
+.usage-card {
+  margin-bottom: 20px;
+  padding: 20px;
+  border-radius: 8px;
+  background: rgb(var(--now-color--background-secondary, 243, 243, 243));
+  border: 1px solid rgb(var(--now-color--divider-primary, 218, 218, 218));
+}
+
+.usage-card h2 {
+  margin: 0 0 12px 0;
+  font-size: 16px;
+  color: rgb(var(--now-color--text-primary, 41, 41, 41));
+}
+
+.usage-steps p {
+  margin: 0 0 6px 0;
+  font-size: 13px;
+  padding-left: 8px;
+  border-left: 2px solid rgb(var(--now-color--primary-2, 0, 128, 163));
+}
+
+.usage-endpoint {
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid rgb(var(--now-color--divider-primary, 218, 218, 218));
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.endpoint-label {
+  font-weight: 600;
+  color: rgb(var(--now-color--text-tertiary, 117, 117, 117));
+  text-transform: uppercase;
+  font-size: 10px;
+  letter-spacing: 0.3px;
+}

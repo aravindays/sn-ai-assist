@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true,update_synch=true" db_object_id="90c1236783b443106e79c296feaad312" extends="dl_matcher" label="prompt" max_length="40" name="x_680668_snow_as_0_prompt" type="collection">
+        <element label="llm" max_length="40" name="llm" type="string"/>
+        <element attributes="json_view=true" label="payload" max_length="5000" name="payload" type="string"/>
+        <element label="key" max_length="40" name="key" type="string"/>
+        <element label="prompt" max_length="5000" name="prompt" type="string"/>
+        <element label="value" max_length="40" name="value" type="string"/>
+        <element label="Record data" max_length="5000" name="record_data" type="string"/>
+    </element>
+</database>

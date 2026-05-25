@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script_client">
+    <sys_script_client action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <applies_extended>false</applies_extended>
+        <condition/>
+        <description/>
+        <field>state</field>
+        <global>true</global>
+        <isolate_script>true</isolate_script>
+        <messages/>
+        <name>AI resolution farmatter</name>
+        <order/>
+        <script><![CDATA[function onChange(control, oldValue, newValue, isLoading, isTemplate) {
+    if (isLoading || isTemplate || newValue === oldValue) {
+        return;
+    }
+  //  console.log('Incident state changed to: ' + newValue);
+
+function triggerFormatterStateChange(retryCount) {
+        retryCount = retryCount || 0;
+
+        if (typeof AISummaryFormatter !== 'undefined' &&
+            AISummaryFormatter &&
+            typeof AISummaryFormatter.handleStateChange === 'function') {
+            AISummaryFormatter.handleStateChange();
+            return;
+        }
+
+        if (retryCount < 15) {
+            setTimeout(function() {
+                triggerFormatterStateChange(retryCount + 1);
+            }, 250);
+        }
+    }
+
+    triggerFormatterStateChange(0);
+}]]></script>
+        <sys_class_name>sys_script_client</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-19 04:35:33</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>67f863778378c3106e79c296feaad331</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>AI resolution farmatter</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="x_680668_snow_as_0" source="x_680668_snow_as_0">ee6122af833003106e79c296feaad306</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="x_680668_snow_as_0">ee6122af833003106e79c296feaad306</sys_scope>
+        <sys_update_name>sys_script_client_67f863778378c3106e79c296feaad331</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-19 04:35:33</sys_updated_on>
+        <table>incident</table>
+        <type>onChange</type>
+        <ui_type>10</ui_type>
+        <view/>
+    </sys_script_client>
+</record_update>

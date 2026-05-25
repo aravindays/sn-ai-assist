@@ -1,0 +1,53 @@
+.configure .step {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 24px;
+  padding: 20px;
+  border-radius: 8px;
+  background: rgb(var(--now-color--background-secondary, 243, 243, 243));
+  border: 1px solid rgb(var(--now-color--divider-primary, 218, 218, 218));
+}
+
+.step-number {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: rgb(var(--now-color--primary-2, 0, 128, 163));
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.step-content {
+  flex: 1;
+}
+
+.step-content h2 {
+  margin: 0 0 8px 0;
+  font-size: 16px;
+}
+
+.step-content p {
+  margin: 0 0 8px 0;
+  font-size: 13px;
+}
+
+.step-content ul {
+  margin: 0;
+  padding-left: 16px;
+}
+
+.step-content li {
+  font-size: 13px;
+  margin-bottom: 4px;
+}
+
+.step-content pre {
+  margin: 8px 0 0 0;
+  padding: 10px 14px;
+  font-size: 12px;
+}

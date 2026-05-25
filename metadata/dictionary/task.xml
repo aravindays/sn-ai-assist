@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="all_tables.detail_row=short_description,all_tables.display_color=priority,all_tables.live_feed=true,all_tables.text_index_translations=true,extension_model=hierarchy,hasListeners=true,kagami_csindex_enabled=true,largeTable=true,reference_index_include=active" db_object_id="85fb2e42187232108bb255f46a373ab3" label="Task" max_length="40" name="task" text_index="true" type="collection">
+        <element calculation="(function calculatedFieldValue(current) {&#10;&#9;return '';&#10;})(current);" label="AI semantic search" max_length="10000" name="x_680668_snow_as_0_ai_semantic_search" type="string"/>
+    </element>
+</database>

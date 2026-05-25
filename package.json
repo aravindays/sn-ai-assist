@@ -1,0 +1,22 @@
+{
+    "name": "sn-ai-assit",
+    "version": "1.1.0",
+    "description": "",
+    "license": "UNLICENSED",
+    "imports": {
+        "#now:*": "./@types/servicenow/fluent/*/index.js"
+    },
+    "scripts": {
+        "build": "now-sdk build",
+        "deploy": "now-sdk install",
+        "transform": "now-sdk transform",
+        "types": "now-sdk dependencies"
+    },
+    "devDependencies": {
+        "@servicenow/glide": "27.0.5",
+        "@servicenow/react-components": "^0.1.8",
+        "@servicenow/sdk": "4.6.0",
+        "@types/react": "^19.2.15",
+        "@types/react-dom": "^19.2.3"
+    }
+}

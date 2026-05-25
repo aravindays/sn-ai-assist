@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="payload" label="payload" language="en" table="x_680668_snow_as_0_prompt">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>payload</element>
+            <help/>
+            <hint/>
+            <label>payload</label>
+            <language>en</language>
+            <name>x_680668_snow_as_0_prompt</name>
+            <plural/>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-18 09:43:14</sys_created_on>
+            <sys_id>db06ebef83b443106e79c296feaad33b</sys_id>
+            <sys_mod_count>4</sys_mod_count>
+            <sys_name>payload</sys_name>
+            <sys_package display_value="x_680668_snow_as_0" source="x_680668_snow_as_0">ee6122af833003106e79c296feaad306</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="x_680668_snow_as_0">ee6122af833003106e79c296feaad306</sys_scope>
+            <sys_update_name>sys_documentation_x_680668_snow_as_0_prompt_payload_en</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-18 09:43:15</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

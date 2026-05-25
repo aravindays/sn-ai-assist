@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="x_680668_snow_as_0_prompt">
+    <x_680668_snow_as_0_prompt action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <key>llm</key>
+        <llm/>
+        <order>900</order>
+        <payload>{"endpoint":"https://your-custom-llm-endpoint.com/v1/chat/completions","method":"POST","auth_header_name":"Authorization","auth_header_value":"Bearer {{api_key}}","content_type":"application/json","extra_headers":{},"body":{"model":"your-model-name","messages":[{"role":"system","content":"{{system_prompt}}"},{"role":"user","content":"{{message}}"}],"temperature":0.7,"max_tokens":4096},"response_path":"choices[0].message.content"}</payload>
+        <prompt/>
+        <record_data/>
+        <sys_class_name>x_680668_snow_as_0_prompt</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-18 10:53:43</sys_created_on>
+        <sys_id>e8c5bb9c7aa74ba98995717dc636829d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>900</sys_name>
+        <sys_package display_value="x_680668_snow_as_0" source="x_680668_snow_as_0">ee6122af833003106e79c296feaad306</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="x_680668_snow_as_0">ee6122af833003106e79c296feaad306</sys_scope>
+        <sys_update_name>x_680668_snow_as_0_prompt_e8c5bb9c7aa74ba98995717dc636829d</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-18 10:53:43</sys_updated_on>
+        <value>custom</value>
+    </x_680668_snow_as_0_prompt>
+</record_update>

@@ -1,0 +1,52 @@
+.progress-bar {
+  height: 10px;
+  background: rgb(var(--now-color--background-tertiary, 235, 235, 235));
+  border-radius: 5px;
+  overflow: hidden;
+  margin: 16px 0 8px;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #4caf50, #81c784);
+  border-radius: 5px;
+  transition: width 0.3s ease;
+}
+
+.progress-label {
+  font-size: 13px;
+  color: rgb(var(--now-color--text-tertiary, 117, 117, 117));
+  margin-bottom: 24px;
+}
+
+.status-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 24px 0;
+}
+
+.status-list li {
+  padding: 8px 12px;
+  border-radius: 4px;
+  margin-bottom: 4px;
+  font-size: 13px;
+  border-left: 3px solid transparent;
+}
+
+.status-list--working li {
+  background: #f1f8e9;
+  border-left-color: #4caf50;
+  color: #33691e;
+}
+
+.status-list--pending li {
+  background: #fff8e1;
+  border-left-color: #ff9800;
+  color: #e65100;
+}
+
+.status-list--broken li {
+  background: #fce4ec;
+  border-left-color: #f44336;
+  color: #b71c1c;
+}

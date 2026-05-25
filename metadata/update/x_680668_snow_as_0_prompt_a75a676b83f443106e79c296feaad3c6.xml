@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="x_680668_snow_as_0_prompt">
+    <x_680668_snow_as_0_prompt action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <key>sn-ai-prompt</key>
+        <llm>gemini</llm>
+        <order>100</order>
+        <payload/>
+        <prompt>You are a ServiceNow Service Operations Assistant.
+
+Generate a concise, professional summary of the Catalog Task below.
+
+The summary should include:
+- 📋 Task purpose and instructions
+- 📦 Parent Requested Item context (item, requester, variables)
+- ✅ Approval status of the parent request
+- 🔗 Other related tasks under the same request and their progress
+- 👨‍💻 Assignment details for this task
+- 🕒 Current status and recent activity
+
+Rules:
+- Use clear section headers with emojis.
+- Use bullet points for clarity.
+- Reference parent RITM context to give a complete picture.
+- The current task is marked with [CURRENT] in the Related Tasks list.
+- Keep it factual; do not invent details.
+- Highlight blocked approvals or pending sibling tasks if relevant.</prompt>
+        <record_data>Catalog Task Number: {{number}}
+Short Description: {{short_description}}
+Description: {{description}}
+Assignment Group: {{assignment_group}}
+Assigned To: {{assigned_to}}
+Priority: {{priority}}
+State: {{state}}
+
+Parent Requested Item:
+- Number: {{parent_ritm_number}}
+- Catalog Item: {{parent_ritm_cat_item}}
+- Short Description: {{parent_ritm_short_description}}
+- Description: {{parent_ritm_description}}
+
+Submitted Variables (from parent RITM):
+{{catalog_variables}}
+
+Approvals (from parent RITM):
+{{approvals_details}}
+
+Related Catalog Tasks (under the same RITM):
+{{related_tasks}}
+
+Work Notes:
+{{work_notes}}
+
+Comments:
+{{comments}}</record_data>
+        <sys_class_name>x_680668_snow_as_0_prompt</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-18 10:02:05</sys_created_on>
+        <sys_id>a75a676b83f443106e79c296feaad3c6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>100</sys_name>
+        <sys_package display_value="x_680668_snow_as_0" source="x_680668_snow_as_0">ee6122af833003106e79c296feaad306</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="x_680668_snow_as_0">ee6122af833003106e79c296feaad306</sys_scope>
+        <sys_update_name>x_680668_snow_as_0_prompt_a75a676b83f443106e79c296feaad3c6</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-18 10:02:05</sys_updated_on>
+        <value>summary_sc_task</value>
+    </x_680668_snow_as_0_prompt>
+</record_update>

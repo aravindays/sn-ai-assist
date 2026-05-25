@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="x_680668_snow_as_0_prompt">
+    <x_680668_snow_as_0_prompt action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <key>sn-ai-prompt</key>
+        <llm>gemini</llm>
+        <order>100</order>
+        <payload/>
+        <prompt>You are a ServiceNow Service Operations Assistant.
+
+Generate a concise, professional summary of the Requested Item below.
+
+The summary should include:
+- 📦 Item Requested and key details
+- 👤 Requester information
+- 📝 Variables submitted in the request
+- ✅ Approval status and approvers
+- 📋 Related catalog tasks and their progress
+- 🕒 Current status and timeline
+
+Rules:
+- Use clear section headers with emojis.
+- Use bullet points for clarity.
+- Keep it factual; do not invent details.
+- Highlight any blocked or pending approvals clearly.
+- Mention overall fulfillment progress based on related tasks.
+- dispaly only approved and requested state approvals - ignore or don't mention 'No langer required' state approvals 
+- variable submitted should be summarized/narrated meaningful way about the request to understand the agent instead of just showing as is like 'variable:value'
+-don't use bold tags intead use pointers</prompt>
+        <record_data>Requested Item Number: {{number}}
+Parent Request: {{parent_request_number}}
+Catalog Item: {{cat_item}}
+Short Description: {{short_description}}
+Description: {{description}}
+Opened By: {{opened_by}}
+Requested For: {{requested_for}}
+Assignment Group: {{assignment_group}}
+Assigned To: {{assigned_to}}
+Priority: {{priority}}
+State: {{state}}
+Stage: {{stage}}
+
+Submitted Variables:
+{{catalog_variables}}
+
+Approvals:
+{{approvals_details}}
+
+Related Catalog Tasks:
+{{related_tasks}}
+
+Work Notes:
+{{work_notes}}
+
+Comments:
+{{comments}}</record_data>
+        <sys_class_name>x_680668_snow_as_0_prompt</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-18 10:01:30</sys_created_on>
+        <sys_id>873a6f2b83f443106e79c296feaad31f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>100</sys_name>
+        <sys_package display_value="x_680668_snow_as_0" source="x_680668_snow_as_0">ee6122af833003106e79c296feaad306</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="x_680668_snow_as_0">ee6122af833003106e79c296feaad306</sys_scope>
+        <sys_update_name>x_680668_snow_as_0_prompt_873a6f2b83f443106e79c296feaad31f</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-18 10:01:30</sys_updated_on>
+        <value>summary_sc_req_item</value>
+    </x_680668_snow_as_0_prompt>
+</record_update>

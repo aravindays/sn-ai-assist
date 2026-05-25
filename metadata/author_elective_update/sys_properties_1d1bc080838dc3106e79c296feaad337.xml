@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_properties">
+    <sys_properties action="DELETE">
+        <choices/>
+        <description/>
+        <ignore_cache>false</ignore_cache>
+        <is_private>false</is_private>
+        <name>build_agent.backout.manifest.039130f3837083106e79c296feaad35b</name>
+        <read_roles/>
+        <suffix>x_680668_snow_as_0</suffix>
+        <sys_class_name>sys_properties</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-19 07:03:30</sys_created_on>
+        <sys_id>1d1bc080838dc3106e79c296feaad337</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>build_agent.backout.manifest.039130f3837083106e79c296feaad35b</sys_name>
+        <sys_package display_value="SNow Assist" source="x_680668_snow_as_0">ee6122af833003106e79c296feaad306</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SNow Assist">ee6122af833003106e79c296feaad306</sys_scope>
+        <sys_update_name>sys_properties_1d1bc080838dc3106e79c296feaad337</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-19 07:03:30</sys_updated_on>
+        <type>string</type>
+        <value>{"updateSetId":"039130f3837083106e79c296feaad35b","hierarchy":["fb9a4800838dc3106e79c296feaad323","039130f3837083106e79c296feaad35b"],"createdAt":"2026-05-19 00:03:30","totalVersions":4,"operations":[{"versionId":"ddaa8800838dc3106e79c296feaad3c3","name":"sys_script_include_fa415f2783fc03106e79c296feaad307","action":"revert","reason":null,"previousVersionId":"53c54c04834dc3106e79c296feaad3a0","updateSetId":"fb9a4800838dc3106e79c296feaad323"},{"versionId":"e1aac800838dc3106e79c296feaad316","name":"sys_ui_macro_a235d32b833443106e79c296feaad3e9","action":"revert","reason":null,"previousVersionId":"31843cbb837083106e79c296feaad39d","updateSetId":"fb9a4800838dc3106e79c296feaad323"},{"versionId":"31aac800838dc3106e79c296feaad31f","name":"x_680668_snow_as_0_prompt_0d96af2383f443106e79c296feaad394","action":"revert","reason":null,"previousVersionId":"b7199b3383f4c3106e79c296feaad3ef","updateSetId":"fb9a4800838dc3106e79c296feaad323"},{"versionId":"ab9170f3837083106e79c296feaad3f0","name":"sys_ui_macro_a235d32b833443106e79c296feaad3e9","action":"dedup","reason":null,"previousVersionId":null,"updateSetId":"039130f3837083106e79c296feaad35b"}]}</value>
+        <write_roles/>
+    </sys_properties>
+    <sys_translated_text action="DELETE" query="documentkey=1d1bc080838dc3106e79c296feaad337"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="x_680668_snow_as_0">ee6122af833003106e79c296feaad306</application>
+        <file_path/>
+        <instance_id>5a416a55db56f95c2f082a5913961950</instance_id>
+        <instance_name>dev202560</instance_name>
+        <name>sys_properties_1d1bc080838dc3106e79c296feaad337</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_properties"><sys_properties action="INSERT_OR_UPDATE"><choices/><description/><ignore_cache>false</ignore_cache><is_private>false</is_private><name>build_agent.backout.manifest.039130f3837083106e79c296feaad35b</name><read_roles/><suffix>x_680668_snow_as_0</suffix><sys_class_name>sys_properties</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-05-19 07:03:30</sys_created_on><sys_id>1d1bc080838dc3106e79c296feaad337</sys_id><sys_mod_count>0</sys_mod_count><sys_name>build_agent.backout.manifest.039130f3837083106e79c296feaad35b</sys_name><sys_package display_value="SNow Assist" source="x_680668_snow_as_0">ee6122af833003106e79c296feaad306</sys_package><sys_policy/><sys_scope display_value="SNow Assist">ee6122af833003106e79c296feaad306</sys_scope><sys_update_name>sys_properties_1d1bc080838dc3106e79c296feaad337</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-05-19 07:03:30</sys_updated_on><type>string</type><value>{"updateSetId":"039130f3837083106e79c296feaad35b","hierarchy":["fb9a4800838dc3106e79c296feaad323","039130f3837083106e79c296feaad35b"],"createdAt":"2026-05-19 00:03:30","totalVersions":4,"operations":[{"versionId":"ddaa8800838dc3106e79c296feaad3c3","name":"sys_script_include_fa415f2783fc03106e79c296feaad307","action":"revert","reason":null,"previousVersionId":"53c54c04834dc3106e79c296feaad3a0","updateSetId":"fb9a4800838dc3106e79c296feaad323"},{"versionId":"e1aac800838dc3106e79c296feaad316","name":"sys_ui_macro_a235d32b833443106e79c296feaad3e9","action":"revert","reason":null,"previousVersionId":"31843cbb837083106e79c296feaad39d","updateSetId":"fb9a4800838dc3106e79c296feaad323"},{"versionId":"31aac800838dc3106e79c296feaad31f","name":"x_680668_snow_as_0_prompt_0d96af2383f443106e79c296feaad394","action":"revert","reason":null,"previousVersionId":"b7199b3383f4c3106e79c296feaad3ef","updateSetId":"fb9a4800838dc3106e79c296feaad323"},{"versionId":"ab9170f3837083106e79c296feaad3f0","name":"sys_ui_macro_a235d32b833443106e79c296feaad3e9","action":"dedup","reason":null,"previousVersionId":null,"updateSetId":"039130f3837083106e79c296feaad35b"}]}</value><write_roles/></sys_properties><sys_translated_text action="delete_multiple" query="documentkey=1d1bc080838dc3106e79c296feaad337"/></record_update>]]></payload>
+        <payload_hash>435104113</payload_hash>
+        <record_name>build_agent.backout.manifest.039130f3837083106e79c296feaad35b</record_name>
+        <reverted_from/>
+        <source>7a6122af833003106e79c296feaad30f</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-19 07:03:34</sys_created_on>
+        <sys_id>121b0480838dc3106e79c296feaad3bb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19e3f0c0a140000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-19 07:03:34</sys_updated_on>
+        <type>System Property</type>
+        <update_guid>ca1b0480c38dc3103bb1cf9e30f88587</update_guid>
+        <update_guid_history>ca1b0480c38dc3103bb1cf9e30f88587:435104113</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-19 07:03:37</sys_created_on>
+        <sys_db_object display_value="" name="sys_properties">sys_properties</sys_db_object>
+        <sys_id>2cfa8e23ed5a464bb1e635de81d02eb1</sys_id>
+        <sys_metadata>1d1bc080838dc3106e79c296feaad337</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>build_agent.backout.manifest.039130f3837083106e79c296feaad35b</sys_name>
+        <sys_package display_value="x_680668_snow_as_0" source="x_680668_snow_as_0">ee6122af833003106e79c296feaad306</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="x_680668_snow_as_0">ee6122af833003106e79c296feaad306</sys_scope>
+        <sys_scope_delete display_value="">33f826b9ada0416480d0cf0164123e10</sys_scope_delete>
+        <sys_update_name>sys_properties_1d1bc080838dc3106e79c296feaad337</sys_update_name>
+        <sys_update_version display_value="sys_properties_1d1bc080838dc3106e79c296feaad337">121b0480838dc3106e79c296feaad3bb</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-19 07:03:37</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

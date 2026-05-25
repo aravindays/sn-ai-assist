@@ -1,0 +1,428 @@
+[now-sdk] Initiating the build process ...
+[now-sdk] Building project from /Users/nageswari/ServiceNow PDI/sn-ai-assit...
+[now-sdk] WARN: No tsconfig.json found in "src/client" directory, using default compiler options for type checking
+[now-sdk] Type check completed successfully
+[now-sdk] Bundled chunk: main.jsdbx (478291 bytes)
+[now-sdk] Bundled asset: main.jsdbx.map (3005171 bytes)
+[now-sdk] Bundled asset: index.html (2944 bytes)
+[now-sdk] Bundled asset: .translations.json (20 bytes)
+[now-sdk] Bundled asset: index.ui-source-manifest.json (1195 bytes)
+[now-sdk] Built source artifact "x_680668_snow_as_0_docs.do - BYOUI Files" (0.06 MB, 27 files)
+[now-sdk] WARN: Record "x_680668_snow_as_0_prompt.ea9df7a2c22b41238f86fd9f1aa5c791" is defined 2 times in the project:
+    1. src/fluent/generated/other/x-680668-snow-as-0-prompt/x_680668_snow_as_0_prompt_ea9df7a2c22b41238f86fd9f1aa5c791.now.ts:3
+    2. metadata/update/x_680668_snow_as_0_prompt_ea9df7a2c22b41238f86fd9f1aa5c791.xml
+[now-sdk] WARN: Record "x_680668_snow_as_0_prompt.e8c5bb9c7aa74ba98995717dc636829d" is defined 2 times in the project:
+    1. src/fluent/generated/other/x-680668-snow-as-0-prompt/x_680668_snow_as_0_prompt_e8c5bb9c7aa74ba98995717dc636829d.now.ts:3
+    2. metadata/update/x_680668_snow_as_0_prompt_e8c5bb9c7aa74ba98995717dc636829d.xml
+[now-sdk] WARN: Record "x_680668_snow_as_0_prompt.e6af45c1838107106e79c296feaad3ed" is defined 2 times in the project:
+    1. src/fluent/generated/other/x-680668-snow-as-0-prompt/x_680668_snow_as_0_prompt_e6af45c1838107106e79c296feaad3ed.now.ts:3
+    2. metadata/update/x_680668_snow_as_0_prompt_e6af45c1838107106e79c296feaad3ed.xml
+[now-sdk] WARN: Record "x_680668_snow_as_0_prompt.b087236f83b443106e79c296feaad3c2" is defined 2 times in the project:
+    1. src/fluent/generated/other/x-680668-snow-as-0-prompt/x_680668_snow_as_0_prompt_b087236f83b443106e79c296feaad3c2.now.ts:3
+    2. metadata/update/x_680668_snow_as_0_prompt_b087236f83b443106e79c296feaad3c2.xml
+[now-sdk] WARN: Record "x_680668_snow_as_0_prompt.a75a676b83f443106e79c296feaad3c6" is defined 2 times in the project:
+    1. src/fluent/generated/other/x-680668-snow-as-0-prompt/x_680668_snow_as_0_prompt_a75a676b83f443106e79c296feaad3c6.now.ts:3
+    2. metadata/update/x_680668_snow_as_0_prompt_a75a676b83f443106e79c296feaad3c6.xml
+[now-sdk] WARN: Record "x_680668_snow_as_0_prompt.9e0ff056e00b40ec90850e7bcfaeb331" is defined 2 times in the project:
+    1. src/fluent/generated/other/x-680668-snow-as-0-prompt/x_680668_snow_as_0_prompt_9e0ff056e00b40ec90850e7bcfaeb331.now.ts:3
+    2. metadata/update/x_680668_snow_as_0_prompt_9e0ff056e00b40ec90850e7bcfaeb331.xml
+[now-sdk] WARN: Record "x_680668_snow_as_0_prompt.9397a3e383f443106e79c296feaad308" is defined 2 times in the project:
+    1. src/fluent/generated/other/x-680668-snow-as-0-prompt/x_680668_snow_as_0_prompt_9397a3e383f443106e79c296feaad308.now.ts:3
+    2. metadata/update/x_680668_snow_as_0_prompt_9397a3e383f443106e79c296feaad308.xml
+[now-sdk] WARN: Record "x_680668_snow_as_0_prompt.873a6f2b83f443106e79c296feaad31f" is defined 2 times in the project:
+    1. src/fluent/generated/other/x-680668-snow-as-0-prompt/x_680668_snow_as_0_prompt_873a6f2b83f443106e79c296feaad31f.now.ts:3
+    2. metadata/update/x_680668_snow_as_0_prompt_873a6f2b83f443106e79c296feaad31f.xml
+[now-sdk] WARN: Record "x_680668_snow_as_0_prompt.7f876bef83b443106e79c296feaad31e" is defined 2 times in the project:
+    1. src/fluent/generated/other/x-680668-snow-as-0-prompt/x_680668_snow_as_0_prompt_7f876bef83b443106e79c296feaad31e.now.ts:3
+    2. metadata/update/x_680668_snow_as_0_prompt_7f876bef83b443106e79c296feaad31e.xml
+[now-sdk] WARN: Record "x_680668_snow_as_0_prompt.6b6d955d593b413db29515c8f352934b" is defined 2 times in the project:
+    1. src/fluent/generated/other/x-680668-snow-as-0-prompt/x_680668_snow_as_0_prompt_6b6d955d593b413db29515c8f352934b.now.ts:3
+    2. metadata/update/x_680668_snow_as_0_prompt_6b6d955d593b413db29515c8f352934b.xml
+[now-sdk] WARN: Record "x_680668_snow_as_0_prompt.563bfb05830947106e79c296feaad387" is defined 2 times in the project:
+    1. src/fluent/generated/other/x-680668-snow-as-0-prompt/x_680668_snow_as_0_prompt_563bfb05830947106e79c296feaad387.now.ts:3
+    2. metadata/update/x_680668_snow_as_0_prompt_563bfb05830947106e79c296feaad387.xml
+[now-sdk] WARN: Record "x_680668_snow_as_0_prompt.51aff048725b412ab84e9d601e913e32" is defined 2 times in the project:
+    1. src/fluent/generated/other/x-680668-snow-as-0-prompt/x_680668_snow_as_0_prompt_51aff048725b412ab84e9d601e913e32.now.ts:3
+    2. metadata/update/x_680668_snow_as_0_prompt_51aff048725b412ab84e9d601e913e32.xml
+[now-sdk] WARN: Record "x_680668_snow_as_0_prompt.40169e87fa99455c9e25b6fc2e963584" is defined 2 times in the project:
+    1. src/fluent/generated/other/x-680668-snow-as-0-prompt/x_680668_snow_as_0_prompt_40169e87fa99455c9e25b6fc2e963584.now.ts:3
+    2. metadata/update/x_680668_snow_as_0_prompt_40169e87fa99455c9e25b6fc2e963584.xml
+[now-sdk] WARN: Record "x_680668_snow_as_0_prompt.307a7f45830947106e79c296feaad338" is defined 2 times in the project:
+    1. src/fluent/generated/other/x-680668-snow-as-0-prompt/x_680668_snow_as_0_prompt_307a7f45830947106e79c296feaad338.now.ts:3
+    2. metadata/update/x_680668_snow_as_0_prompt_307a7f45830947106e79c296feaad338.xml
+[now-sdk] WARN: Record "x_680668_snow_as_0_prompt.0d96af2383f443106e79c296feaad394" is defined 2 times in the project:
+    1. src/fluent/generated/other/x-680668-snow-as-0-prompt/x_680668_snow_as_0_prompt_0d96af2383f443106e79c296feaad394.now.ts:3
+    2. metadata/update/x_680668_snow_as_0_prompt_0d96af2383f443106e79c296feaad394.xml
+[now-sdk] WARN: Record "sys_ws_operation.cc6a5798eb464b1fb09ac14112dd7b30" is defined 2 times in the project:
+    1. src/fluent/generated/integrations-inbound/scripted-rest-api/sys_ws_definition_649c2a4dd9d5441eb8fd6673f755011b.now.ts:3
+    2. metadata/update/sys_ws_operation_cc6a5798eb464b1fb09ac14112dd7b30.xml
+[now-sdk] WARN: Record "sys_ws_operation.7b8f183f7bd84f9fa7abb4fd5c3996c3" is defined 2 times in the project:
+    1. src/fluent/generated/integrations-inbound/scripted-rest-api/sys_ws_definition_649c2a4dd9d5441eb8fd6673f755011b.now.ts:3
+    2. metadata/update/sys_ws_operation_7b8f183f7bd84f9fa7abb4fd5c3996c3.xml
+[now-sdk] WARN: Record "sys_ws_operation.5d2d8ad8ba73430e8f55e8154887af65" is defined 2 times in the project:
+    1. src/fluent/generated/integrations-inbound/scripted-rest-api/sys_ws_definition_649c2a4dd9d5441eb8fd6673f755011b.now.ts:3
+    2. metadata/update/sys_ws_operation_5d2d8ad8ba73430e8f55e8154887af65.xml
+[now-sdk] WARN: Record "sys_ws_operation.32c93b601fa24a2ba63b511ac6b3638d" is defined 2 times in the project:
+    1. src/fluent/generated/integrations-inbound/scripted-rest-api/sys_ws_definition_649c2a4dd9d5441eb8fd6673f755011b.now.ts:3
+    2. metadata/update/sys_ws_operation_32c93b601fa24a2ba63b511ac6b3638d.xml
+[now-sdk] WARN: Record "sys_ws_operation.1e3ee67c436d41b4bab3736f4afe455c" is defined 2 times in the project:
+    1. src/fluent/generated/integrations-inbound/scripted-rest-api/sys_ws_definition_649c2a4dd9d5441eb8fd6673f755011b.now.ts:3
+    2. metadata/update/sys_ws_operation_1e3ee67c436d41b4bab3736f4afe455c.xml
+[now-sdk] WARN: Record "sys_ws_operation.0b619fc8595a47a98e3b3b0a447db6d7" is defined 2 times in the project:
+    1. src/fluent/generated/integrations-inbound/scripted-rest-api/sys_ws_definition_649c2a4dd9d5441eb8fd6673f755011b.now.ts:3
+    2. metadata/update/sys_ws_operation_0b619fc8595a47a98e3b3b0a447db6d7.xml
+[now-sdk] WARN: Record "sys_ws_definition.649c2a4dd9d5441eb8fd6673f755011b" is defined 2 times in the project:
+    1. src/fluent/generated/integrations-inbound/scripted-rest-api/sys_ws_definition_649c2a4dd9d5441eb8fd6673f755011b.now.ts:3
+    2. metadata/update/sys_ws_definition_649c2a4dd9d5441eb8fd6673f755011b.xml
+[now-sdk] WARN: Record "sys_ux_lib_asset.02f9204b9998494b850599b9f2ab8df6" is defined 2 times in the project:
+    1. dist/static/main.jsdbx
+    2. metadata/update/sys_ux_lib_asset_b616aa4bcab24c54a223910542d28b8e.xml
+[now-sdk] WARN: Record "sn_glider_source_artifact.b81a622a385243cab42d42e0536bd51c" is defined 2 times in the project:
+    1. src/fluent/generated/other/sys-ui-page/x_680668_snow_as_0_docs.now.ts:5
+    2. metadata/update/sys_ux_lib_asset_b616aa4bcab24c54a223910542d28b8e.xml
+[now-sdk] WARN: Record "sys_ux_lib_asset.80cb4628ef844a2d8a78e61b89f8546b" is defined 2 times in the project:
+    1. dist/static/main.jsdbx.map
+    2. metadata/update/sys_ux_lib_asset_83cb916305144ab1829baeaecb86b3b4.xml
+[now-sdk] WARN: Record "sys_user_role.fa6122af833003106e79c296feaad35a" is defined 2 times in the project:
+    1. src/fluent/generated/security/role/sys_user_role_fa6122af833003106e79c296feaad35a.now.ts:3
+    2. metadata/update/sys_user_role_fa6122af833003106e79c296feaad35a.xml
+[now-sdk] WARN: Record "sys_user_role.b66122af833003106e79c296feaad34c" is defined 2 times in the project:
+    1. src/fluent/generated/security/role/sys_user_role_b66122af833003106e79c296feaad34c.now.ts:3
+    2. metadata/update/sys_user_role_b66122af833003106e79c296feaad34c.xml
+[now-sdk] WARN: Record "sys_ui_element.0a36632383f443106e79c296feaad39f" is defined 2 times in the project:
+    1. src/fluent/generated/other/sys-ui-element/sys_ui_section_74c1236783b443106e79c296feaad3e5.now.ts:3
+    2. metadata/update/sys_ui_section_74c1236783b443106e79c296feaad3e5.xml
+[now-sdk] WARN: Record "sys_ui_element.c236632383f443106e79c296feaad3a0" is defined 2 times in the project:
+    1. src/fluent/generated/other/sys-ui-element/sys_ui_section_74c1236783b443106e79c296feaad3e5.now.ts:13
+    2. metadata/update/sys_ui_section_74c1236783b443106e79c296feaad3e5.xml
+[now-sdk] WARN: Record "sys_ui_element.b1c42908838907106e79c296feaad3ae" is defined 2 times in the project:
+    1. src/fluent/generated/other/sys-ui-element/sys_ui_section_74c1236783b443106e79c296feaad3e5.now.ts:31
+    2. metadata/update/sys_ui_section_74c1236783b443106e79c296feaad3e5.xml
+[now-sdk] WARN: Record "sys_ui_element.31c42908838907106e79c296feaad3af" is defined 2 times in the project:
+    1. src/fluent/generated/other/sys-ui-element/sys_ui_section_74c1236783b443106e79c296feaad3e5.now.ts:41
+    2. metadata/update/sys_ui_section_74c1236783b443106e79c296feaad3e5.xml
+[now-sdk] WARN: Record "sys_ui_element.bdc42908838907106e79c296feaad3af" is defined 2 times in the project:
+    1. src/fluent/generated/other/sys-ui-element/sys_ui_section_74c1236783b443106e79c296feaad3e5.now.ts:50
+    2. metadata/update/sys_ui_section_74c1236783b443106e79c296feaad3e5.xml
+[now-sdk] WARN: Record "sys_ui_element.3dc42908838907106e79c296feaad3b0" is defined 2 times in the project:
+    1. src/fluent/generated/other/sys-ui-element/sys_ui_section_74c1236783b443106e79c296feaad3e5.now.ts:59
+    2. metadata/update/sys_ui_section_74c1236783b443106e79c296feaad3e5.xml
+[now-sdk] WARN: Record "sys_ui_element.b9c42908838907106e79c296feaad3b1" is defined 2 times in the project:
+    1. src/fluent/generated/other/sys-ui-element/sys_ui_section_74c1236783b443106e79c296feaad3e5.now.ts:69
+    2. metadata/update/sys_ui_section_74c1236783b443106e79c296feaad3e5.xml
+[now-sdk] WARN: Record "sys_ui_element.4636632383f443106e79c296feaad3a4" is defined 2 times in the project:
+    1. src/fluent/generated/other/sys-ui-element/sys_ui_section_74c1236783b443106e79c296feaad3e5.now.ts:22
+    2. metadata/update/sys_ui_section_74c1236783b443106e79c296feaad3e5.xml
+[now-sdk] WARN: Record "sys_ui_element.b5c42908838907106e79c296feaad3b3" is defined 2 times in the project:
+    1. src/fluent/generated/other/sys-ui-element/sys_ui_section_74c1236783b443106e79c296feaad3e5.now.ts:78
+    2. metadata/update/sys_ui_section_74c1236783b443106e79c296feaad3e5.xml
+[now-sdk] WARN: Record "sys_ui_section.74c1236783b443106e79c296feaad3e5" is defined 2 times in the project:
+    1. src/fluent/generated/data/form-section/sys_ui_section_74c1236783b443106e79c296feaad3e5.now.ts:3
+    2. metadata/update/sys_ui_section_74c1236783b443106e79c296feaad3e5.xml
+[now-sdk] WARN: Record "sys_ui_script.ee74d7ab83f043106e79c296feaad36d" is defined 2 times in the project:
+    1. src/fluent/generated/client-development/ui-script/sys_ui_script_ee74d7ab83f043106e79c296feaad36d.now.ts:3
+    2. metadata/update/sys_ui_script_ee74d7ab83f043106e79c296feaad36d.xml
+[now-sdk] WARN: Record "sys_ui_page.d4ee5791ca234123af536d439a482481" is defined 2 times in the project:
+    1. src/fluent/generated/other/sys-ui-page/x_680668_snow_as_0_ai_summary_ws.now.ts:4
+    2. metadata/update/sys_ui_page_d4ee5791ca234123af536d439a482481.xml
+[now-sdk] WARN: Record "sys_ui_page.8fa4885f03fd401a8db2d163ca5be437" is defined 2 times in the project:
+    1. src/fluent/generated/other/sys-ui-page/x_680668_snow_as_0_docs.now.ts:5
+    2. metadata/update/sys_ui_page_8fa4885f03fd401a8db2d163ca5be437.xml
+[now-sdk] WARN: Record "sn_glider_source_artifact_m2m.00693066e4e14badbbfcfd3f189dbd5d" is defined 2 times in the project:
+    1. src/fluent/generated/other/sys-ui-page/x_680668_snow_as_0_docs.now.ts:5
+    2. metadata/update/sys_ui_page_8fa4885f03fd401a8db2d163ca5be437.xml
+[now-sdk] WARN: Record "sys_ui_macro.a8e59b6b833443106e79c296feaad37b" is defined 2 times in the project:
+    1. src/fluent/generated/other/sys-ui-macro/sys_ui_macro_a8e59b6b833443106e79c296feaad37b.now.ts:3
+    2. metadata/update/sys_ui_macro_a8e59b6b833443106e79c296feaad37b.xml
+[now-sdk] WARN: Record "sys_ui_formatter.b037972f833443106e79c296feaad30c" is defined 2 times in the project:
+    1. src/fluent/generated/other/sys-ui-formatter/sys_ui_formatter_b037972f833443106e79c296feaad30c.now.ts:3
+    2. metadata/update/sys_ui_formatter_b037972f833443106e79c296feaad30c.xml
+[now-sdk] WARN: Record "sys_ui_formatter.2da067a383b443106e79c296feaad32f" is defined 2 times in the project:
+    1. src/fluent/generated/other/sys-ui-formatter/sys_ui_formatter_2da067a383b443106e79c296feaad32f.now.ts:3
+    2. metadata/update/sys_ui_formatter_2da067a383b443106e79c296feaad32f.xml
+[now-sdk] WARN: Record "sys_ui_formatter.07e0afa383b443106e79c296feaad35a" is defined 2 times in the project:
+    1. src/fluent/generated/other/sys-ui-formatter/sys_ui_formatter_07e0afa383b443106e79c296feaad35a.now.ts:3
+    2. metadata/update/sys_ui_formatter_07e0afa383b443106e79c296feaad35a.xml
+[now-sdk] WARN: Record "sys_ui_action_role.6d424888ef1749ca893432600c0d4965" is defined 2 times in the project:
+    1. src/fluent/generated/server-development/ui-action/sys_ui_action_74cc637f8378c3106e79c296feaad394.now.ts:3
+    2. metadata/update/sys_ui_action_role_6d424888ef1749ca893432600c0d4965.xml
+[now-sdk] WARN: Record "sys_ui_action.74cc637f8378c3106e79c296feaad394" is defined 2 times in the project:
+    1. src/fluent/generated/server-development/ui-action/sys_ui_action_74cc637f8378c3106e79c296feaad394.now.ts:3
+    2. metadata/update/sys_ui_action_74cc637f8378c3106e79c296feaad394.xml
+[now-sdk] WARN: Record "sys_security_acl_role.b9c1e36783b443106e79c296feaad3b1" is defined 2 times in the project:
+    1. src/fluent/generated/security/access-control/sys_security_acl_31c1e36783b443106e79c296feaad369.now.ts:3
+    2. metadata/update/sys_security_acl_role_b9c1e36783b443106e79c296feaad3b1.xml
+[now-sdk] WARN: Record "sys_security_acl_role.b9c1e36783b443106e79c296feaad3a6" is defined 2 times in the project:
+    1. src/fluent/generated/security/access-control/sys_security_acl_75c1e36783b443106e79c296feaad39d.now.ts:3
+    2. metadata/update/sys_security_acl_role_b9c1e36783b443106e79c296feaad3a6.xml
+[now-sdk] WARN: Record "sys_security_acl_role.8ac19fef83f043106e79c296feaad3bf" is defined 2 times in the project:
+    1. src/fluent/generated/security/access-control/sys_security_acl_82c19fef83f043106e79c296feaad3b9.now.ts:3
+    2. metadata/update/sys_security_acl_role_8ac19fef83f043106e79c296feaad3bf.xml
+[now-sdk] WARN: Record "sys_security_acl_role.86c1276783b443106e79c296feaad307" is defined 2 times in the project:
+    1. src/fluent/generated/security/access-control/sys_security_acl_f9c1e36783b443106e79c296feaad3cc.now.ts:3
+    2. metadata/update/sys_security_acl_role_86c1276783b443106e79c296feaad307.xml
+[now-sdk] WARN: Record "sys_security_acl_role.79c1e36783b443106e79c296feaad3b6" is defined 2 times in the project:
+    1. src/fluent/generated/security/access-control/sys_security_acl_b9c1e36783b443106e79c296feaad387.now.ts:3
+    2. metadata/update/sys_security_acl_role_79c1e36783b443106e79c296feaad3b6.xml
+[now-sdk] WARN: Record "sys_security_acl_role.71c1e36783b443106e79c296feaad39d" is defined 2 times in the project:
+    1. src/fluent/generated/security/access-control/sys_security_acl_3dc1e36783b443106e79c296feaad392.now.ts:3
+    2. metadata/update/sys_security_acl_role_71c1e36783b443106e79c296feaad39d.xml
+[now-sdk] WARN: Record "sys_security_acl_role.5ec1276783b443106e79c296feaad3e8" is defined 2 times in the project:
+    1. src/fluent/generated/security/access-control/sys_security_acl_d6c1276783b443106e79c296feaad3d3.now.ts:3
+    2. metadata/update/sys_security_acl_role_5ec1276783b443106e79c296feaad3e8.xml
+[now-sdk] WARN: Record "sys_security_acl_role.52c1676783b443106e79c296feaad301" is defined 2 times in the project:
+    1. src/fluent/generated/security/access-control/sys_security_acl_16c1276783b443106e79c296feaad3df.now.ts:3
+    2. metadata/update/sys_security_acl_role_52c1676783b443106e79c296feaad301.xml
+[now-sdk] WARN: Record "sys_security_acl_role.52c1276783b443106e79c296feaad3d5" is defined 2 times in the project:
+    1. src/fluent/generated/security/access-control/sys_security_acl_cec1276783b443106e79c296feaad38d.now.ts:3
+    2. metadata/update/sys_security_acl_role_52c1276783b443106e79c296feaad3d5.xml
+[now-sdk] WARN: Record "sys_security_acl_role.4ac1e36783b443106e79c296feaad3fb" is defined 2 times in the project:
+    1. src/fluent/generated/security/access-control/sys_security_acl_bdc1e36783b443106e79c296feaad3c0.now.ts:3
+    2. metadata/update/sys_security_acl_role_4ac1e36783b443106e79c296feaad3fb.xml
+[now-sdk] WARN: Record "sys_security_acl_role.30715bef83f043106e79c296feaad301" is defined 2 times in the project:
+    1. src/fluent/generated/security/access-control/sys_security_acl_38711bef83f043106e79c296feaad3fa.now.ts:3
+    2. metadata/update/sys_security_acl_role_30715bef83f043106e79c296feaad301.xml
+[now-sdk] WARN: Record "sys_security_acl_role.2b3153ef83f043106e79c296feaad377" is defined 2 times in the project:
+    1. src/fluent/generated/security/access-control/sys_security_acl_2b311faf83f043106e79c296feaad363.now.ts:3
+    2. metadata/update/sys_security_acl_role_2b3153ef83f043106e79c296feaad377.xml
+[now-sdk] WARN: Record "sys_security_acl_role.16c1276783b443106e79c296feaad3c9" is defined 2 times in the project:
+    1. src/fluent/generated/security/access-control/sys_security_acl_06c1276783b443106e79c296feaad369.now.ts:3
+    2. metadata/update/sys_security_acl_role_16c1276783b443106e79c296feaad3c9.xml
+[now-sdk] WARN: Record "sys_security_acl_role.03a05f6f83f043106e79c296feaad3dd" is defined 2 times in the project:
+    1. src/fluent/generated/security/access-control/sys_security_acl_8fa01f6f83f043106e79c296feaad304.now.ts:3
+    2. metadata/update/sys_security_acl_role_03a05f6f83f043106e79c296feaad3dd.xml
+[now-sdk] WARN: Record "sys_security_acl_role.02c1276783b443106e79c296feaad34e" is defined 2 times in the project:
+    1. src/fluent/generated/security/access-control/sys_security_acl_79c1e36783b443106e79c296feaad3e1.now.ts:3
+    2. metadata/update/sys_security_acl_role_02c1276783b443106e79c296feaad34e.xml
+[now-sdk] WARN: Record "sys_security_acl.f9c1e36783b443106e79c296feaad3cc" is defined 2 times in the project:
+    1. src/fluent/generated/security/access-control/sys_security_acl_f9c1e36783b443106e79c296feaad3cc.now.ts:3
+    2. metadata/update/sys_security_acl_f9c1e36783b443106e79c296feaad3cc.xml
+[now-sdk] WARN: Record "sys_security_acl.d6c1276783b443106e79c296feaad3d3" is defined 2 times in the project:
+    1. src/fluent/generated/security/access-control/sys_security_acl_d6c1276783b443106e79c296feaad3d3.now.ts:3
+    2. metadata/update/sys_security_acl_d6c1276783b443106e79c296feaad3d3.xml
+[now-sdk] WARN: Record "sys_security_acl.cec1276783b443106e79c296feaad38d" is defined 2 times in the project:
+    1. src/fluent/generated/security/access-control/sys_security_acl_cec1276783b443106e79c296feaad38d.now.ts:3
+    2. metadata/update/sys_security_acl_cec1276783b443106e79c296feaad38d.xml
+[now-sdk] WARN: Record "sys_security_acl.bdc1e36783b443106e79c296feaad3c0" is defined 2 times in the project:
+    1. src/fluent/generated/security/access-control/sys_security_acl_bdc1e36783b443106e79c296feaad3c0.now.ts:3
+    2. metadata/update/sys_security_acl_bdc1e36783b443106e79c296feaad3c0.xml
+[now-sdk] WARN: Record "sys_security_acl.b9c1e36783b443106e79c296feaad387" is defined 2 times in the project:
+    1. src/fluent/generated/security/access-control/sys_security_acl_b9c1e36783b443106e79c296feaad387.now.ts:3
+    2. metadata/update/sys_security_acl_b9c1e36783b443106e79c296feaad387.xml
+[now-sdk] WARN: Record "sys_security_acl.8fa01f6f83f043106e79c296feaad304" is defined 2 times in the project:
+    1. src/fluent/generated/security/access-control/sys_security_acl_8fa01f6f83f043106e79c296feaad304.now.ts:3
+    2. metadata/update/sys_security_acl_8fa01f6f83f043106e79c296feaad304.xml
+[now-sdk] WARN: Record "sys_security_acl.82c19fef83f043106e79c296feaad3b9" is defined 2 times in the project:
+    1. src/fluent/generated/security/access-control/sys_security_acl_82c19fef83f043106e79c296feaad3b9.now.ts:3
+    2. metadata/update/sys_security_acl_82c19fef83f043106e79c296feaad3b9.xml
+[now-sdk] WARN: Record "sys_security_acl.79c1e36783b443106e79c296feaad3e1" is defined 2 times in the project:
+    1. src/fluent/generated/security/access-control/sys_security_acl_79c1e36783b443106e79c296feaad3e1.now.ts:3
+    2. metadata/update/sys_security_acl_79c1e36783b443106e79c296feaad3e1.xml
+[now-sdk] WARN: Record "sys_security_acl.75c1e36783b443106e79c296feaad39d" is defined 2 times in the project:
+    1. src/fluent/generated/security/access-control/sys_security_acl_75c1e36783b443106e79c296feaad39d.now.ts:3
+    2. metadata/update/sys_security_acl_75c1e36783b443106e79c296feaad39d.xml
+[now-sdk] WARN: Record "sys_security_acl.3dc1e36783b443106e79c296feaad392" is defined 2 times in the project:
+    1. src/fluent/generated/security/access-control/sys_security_acl_3dc1e36783b443106e79c296feaad392.now.ts:3
+    2. metadata/update/sys_security_acl_3dc1e36783b443106e79c296feaad392.xml
+[now-sdk] WARN: Record "sys_security_acl.38711bef83f043106e79c296feaad3fa" is defined 2 times in the project:
+    1. src/fluent/generated/security/access-control/sys_security_acl_38711bef83f043106e79c296feaad3fa.now.ts:3
+    2. metadata/update/sys_security_acl_38711bef83f043106e79c296feaad3fa.xml
+[now-sdk] WARN: Record "sys_security_acl.31c1e36783b443106e79c296feaad369" is defined 2 times in the project:
+    1. src/fluent/generated/security/access-control/sys_security_acl_31c1e36783b443106e79c296feaad369.now.ts:3
+    2. metadata/update/sys_security_acl_31c1e36783b443106e79c296feaad369.xml
+[now-sdk] WARN: Record "sys_security_acl.2b311faf83f043106e79c296feaad363" is defined 2 times in the project:
+    1. src/fluent/generated/security/access-control/sys_security_acl_2b311faf83f043106e79c296feaad363.now.ts:3
+    2. metadata/update/sys_security_acl_2b311faf83f043106e79c296feaad363.xml
+[now-sdk] WARN: Record "sys_security_acl.16c1276783b443106e79c296feaad3df" is defined 2 times in the project:
+    1. src/fluent/generated/security/access-control/sys_security_acl_16c1276783b443106e79c296feaad3df.now.ts:3
+    2. metadata/update/sys_security_acl_16c1276783b443106e79c296feaad3df.xml
+[now-sdk] WARN: Record "sys_security_acl.06c1276783b443106e79c296feaad369" is defined 2 times in the project:
+    1. src/fluent/generated/security/access-control/sys_security_acl_06c1276783b443106e79c296feaad369.now.ts:3
+    2. metadata/update/sys_security_acl_06c1276783b443106e79c296feaad369.xml
+[now-sdk] WARN: Record "sys_script_include.fa415f2783fc03106e79c296feaad307" is defined 2 times in the project:
+    1. src/fluent/generated/server-development/script-include/sys_script_include_fa415f2783fc03106e79c296feaad307.now.ts:3
+    2. metadata/update/sys_script_include_fa415f2783fc03106e79c296feaad307.xml
+[now-sdk] WARN: Record "sys_script_include.d6715bef83f043106e79c296feaad3a3" is defined 2 times in the project:
+    1. src/fluent/generated/server-development/script-include/sys_script_include_d6715bef83f043106e79c296feaad3a3.now.ts:3
+    2. metadata/update/sys_script_include_d6715bef83f043106e79c296feaad3a3.xml
+[now-sdk] WARN: Record "sys_script_include.6470d36f83f043106e79c296feaad370" is defined 2 times in the project:
+    1. src/fluent/generated/server-development/script-include/sys_script_include_6470d36f83f043106e79c296feaad370.now.ts:3
+    2. metadata/update/sys_script_include_6470d36f83f043106e79c296feaad370.xml
+[now-sdk] WARN: Record "sys_script_include.43c09f6f83f043106e79c296feaad393" is defined 2 times in the project:
+    1. src/fluent/generated/server-development/script-include/sys_script_include_43c09f6f83f043106e79c296feaad393.now.ts:3
+    2. metadata/update/sys_script_include_43c09f6f83f043106e79c296feaad393.xml
+[now-sdk] WARN: Record "sys_script_include.2dff072f83f043106e79c296feaad3ca" is defined 2 times in the project:
+    1. src/fluent/generated/server-development/script-include/sys_script_include_2dff072f83f043106e79c296feaad3ca.now.ts:3
+    2. metadata/update/sys_script_include_2dff072f83f043106e79c296feaad3ca.xml
+[now-sdk] WARN: Record "sys_script_client.67f863778378c3106e79c296feaad331" is defined 2 times in the project:
+    1. src/fluent/generated/client-development/client-script/sys_script_client_67f863778378c3106e79c296feaad331.now.ts:3
+    2. metadata/update/sys_script_client_67f863778378c3106e79c296feaad331.xml
+[now-sdk] WARN: Record "sys_scope_privilege.f8eb4044838dc3106e79c296feaad3dc" is defined 2 times in the project:
+    1. src/fluent/generated/other/sys-scope-privilege/sys_scope_privilege_f8eb4044838dc3106e79c296feaad3dc.now.ts:3
+    2. metadata/update/sys_scope_privilege_f8eb4044838dc3106e79c296feaad3dc.xml
+[now-sdk] WARN: Record "sys_scope_privilege.e516dcb7837c43106e79c296feaad3e2" is defined 2 times in the project:
+    1. src/fluent/generated/other/sys-scope-privilege/sys_scope_privilege_e516dcb7837c43106e79c296feaad3e2.now.ts:3
+    2. metadata/update/sys_scope_privilege_e516dcb7837c43106e79c296feaad3e2.xml
+[now-sdk] WARN: Record "sys_scope_privilege.d916dcb7837c43106e79c296feaad3b1" is defined 2 times in the project:
+    1. src/fluent/generated/other/sys-scope-privilege/sys_scope_privilege_d916dcb7837c43106e79c296feaad3b1.now.ts:3
+    2. metadata/update/sys_scope_privilege_d916dcb7837c43106e79c296feaad3b1.xml
+[now-sdk] WARN: Record "sys_scope_privilege.d91694b7837c43106e79c296feaad36e" is defined 2 times in the project:
+    1. src/fluent/generated/other/sys-scope-privilege/sys_scope_privilege_d91694b7837c43106e79c296feaad36e.now.ts:3
+    2. metadata/update/sys_scope_privilege_d91694b7837c43106e79c296feaad36e.xml
+[now-sdk] WARN: Record "sys_scope_privilege.d68290ff833c43106e79c296feaad376" is defined 2 times in the project:
+    1. src/fluent/generated/other/sys-scope-privilege/sys_scope_privilege_d68290ff833c43106e79c296feaad376.now.ts:3
+    2. metadata/update/sys_scope_privilege_d68290ff833c43106e79c296feaad376.xml
+[now-sdk] WARN: Record "sys_scope_privilege.d282d4ff833c43106e79c296feaad308" is defined 2 times in the project:
+    1. src/fluent/generated/other/sys-scope-privilege/sys_scope_privilege_d282d4ff833c43106e79c296feaad308.now.ts:3
+    2. metadata/update/sys_scope_privilege_d282d4ff833c43106e79c296feaad308.xml
+[now-sdk] WARN: Record "sys_scope_privilege.cd8cc044838dc3106e79c296feaad3f5" is defined 2 times in the project:
+    1. src/fluent/generated/other/sys-scope-privilege/sys_scope_privilege_cd8cc044838dc3106e79c296feaad3f5.now.ts:3
+    2. metadata/update/sys_scope_privilege_cd8cc044838dc3106e79c296feaad3f5.xml
+[now-sdk] WARN: Record "sys_scope_privilege.b4eb4044838dc3106e79c296feaad3d8" is defined 2 times in the project:
+    1. src/fluent/generated/other/sys-scope-privilege/sys_scope_privilege_b4eb4044838dc3106e79c296feaad3d8.now.ts:3
+    2. metadata/update/sys_scope_privilege_b4eb4044838dc3106e79c296feaad3d8.xml
+[now-sdk] WARN: Record "sys_scope_privilege.a98c0c84838dc3106e79c296feaad3c7" is defined 2 times in the project:
+    1. src/fluent/generated/other/sys-scope-privilege/sys_scope_privilege_a98c0c84838dc3106e79c296feaad3c7.now.ts:3
+    2. metadata/update/sys_scope_privilege_a98c0c84838dc3106e79c296feaad3c7.xml
+[now-sdk] WARN: Record "sys_scope_privilege.a916dcb7837c43106e79c296feaad3bd" is defined 2 times in the project:
+    1. src/fluent/generated/other/sys-scope-privilege/sys_scope_privilege_a916dcb7837c43106e79c296feaad3bd.now.ts:3
+    2. metadata/update/sys_scope_privilege_a916dcb7837c43106e79c296feaad3bd.xml
+[now-sdk] WARN: Record "sys_scope_privilege.9e82d4ff833c43106e79c296feaad303" is defined 2 times in the project:
+    1. src/fluent/generated/other/sys-scope-privilege/sys_scope_privilege_9e82d4ff833c43106e79c296feaad303.now.ts:3
+    2. metadata/update/sys_scope_privilege_9e82d4ff833c43106e79c296feaad303.xml
+[now-sdk] WARN: Record "sys_scope_privilege.9916dcb7837c43106e79c296feaad3b5" is defined 2 times in the project:
+    1. src/fluent/generated/other/sys-scope-privilege/sys_scope_privilege_9916dcb7837c43106e79c296feaad3b5.now.ts:3
+    2. metadata/update/sys_scope_privilege_9916dcb7837c43106e79c296feaad3b5.xml
+[now-sdk] WARN: Record "sys_scope_privilege.8db3188083cdc3106e79c296feaad366" is defined 2 times in the project:
+    1. src/fluent/generated/other/sys-scope-privilege/sys_scope_privilege_8db3188083cdc3106e79c296feaad366.now.ts:3
+    2. metadata/update/sys_scope_privilege_8db3188083cdc3106e79c296feaad366.xml
+[now-sdk] WARN: Record "sys_scope_privilege.74eb8044838dc3106e79c296feaad306" is defined 2 times in the project:
+    1. src/fluent/generated/other/sys-scope-privilege/sys_scope_privilege_74eb8044838dc3106e79c296feaad306.now.ts:3
+    2. metadata/update/sys_scope_privilege_74eb8044838dc3106e79c296feaad306.xml
+[now-sdk] WARN: Record "sys_scope_privilege.698cc044838dc3106e79c296feaad3fc" is defined 2 times in the project:
+    1. src/fluent/generated/other/sys-scope-privilege/sys_scope_privilege_698cc044838dc3106e79c296feaad3fc.now.ts:3
+    2. metadata/update/sys_scope_privilege_698cc044838dc3106e79c296feaad3fc.xml
+[now-sdk] WARN: Record "sys_scope_privilege.6916dcb7837c43106e79c296feaad3c1" is defined 2 times in the project:
+    1. src/fluent/generated/other/sys-scope-privilege/sys_scope_privilege_6916dcb7837c43106e79c296feaad3c1.now.ts:3
+    2. metadata/update/sys_scope_privilege_6916dcb7837c43106e79c296feaad3c1.xml
+[now-sdk] WARN: Record "sys_scope_privilege.5916dcb7837c43106e79c296feaad3b9" is defined 2 times in the project:
+    1. src/fluent/generated/other/sys-scope-privilege/sys_scope_privilege_5916dcb7837c43106e79c296feaad3b9.now.ts:3
+    2. metadata/update/sys_scope_privilege_5916dcb7837c43106e79c296feaad3b9.xml
+[now-sdk] WARN: Record "sys_scope_privilege.551694b7837c43106e79c296feaad366" is defined 2 times in the project:
+    1. src/fluent/generated/other/sys-scope-privilege/sys_scope_privilege_551694b7837c43106e79c296feaad366.now.ts:3
+    2. metadata/update/sys_scope_privilege_551694b7837c43106e79c296feaad366.xml
+[now-sdk] WARN: Record "sys_scope_privilege.3ceb8044838dc3106e79c296feaad31b" is defined 2 times in the project:
+    1. src/fluent/generated/other/sys-scope-privilege/sys_scope_privilege_3ceb8044838dc3106e79c296feaad31b.now.ts:3
+    2. metadata/update/sys_scope_privilege_3ceb8044838dc3106e79c296feaad31b.xml
+[now-sdk] WARN: Record "sys_scope_privilege.3ceb4044838dc3106e79c296feaad3d0" is defined 2 times in the project:
+    1. src/fluent/generated/other/sys-scope-privilege/sys_scope_privilege_3ceb4044838dc3106e79c296feaad3d0.now.ts:3
+    2. metadata/update/sys_scope_privilege_3ceb4044838dc3106e79c296feaad3d0.xml
+[now-sdk] WARN: Record "sys_scope_privilege.30eb8044838dc3106e79c296feaad30b" is defined 2 times in the project:
+    1. src/fluent/generated/other/sys-scope-privilege/sys_scope_privilege_30eb8044838dc3106e79c296feaad30b.now.ts:3
+    2. metadata/update/sys_scope_privilege_30eb8044838dc3106e79c296feaad30b.xml
+[now-sdk] WARN: Record "sys_scope_privilege.2916dcb7837c43106e79c296feaad3de" is defined 2 times in the project:
+    1. src/fluent/generated/other/sys-scope-privilege/sys_scope_privilege_2916dcb7837c43106e79c296feaad3de.now.ts:3
+    2. metadata/update/sys_scope_privilege_2916dcb7837c43106e79c296feaad3de.xml
+[now-sdk] WARN: Record "sys_scope_privilege.1e82d4ff833c43106e79c296feaad30c" is defined 2 times in the project:
+    1. src/fluent/generated/other/sys-scope-privilege/sys_scope_privilege_1e82d4ff833c43106e79c296feaad30c.now.ts:3
+    2. metadata/update/sys_scope_privilege_1e82d4ff833c43106e79c296feaad30c.xml
+[now-sdk] WARN: Record "sys_scope_privilege.1d16dcb7837c43106e79c296feaad3ad" is defined 2 times in the project:
+    1. src/fluent/generated/other/sys-scope-privilege/sys_scope_privilege_1d16dcb7837c43106e79c296feaad3ad.now.ts:3
+    2. metadata/update/sys_scope_privilege_1d16dcb7837c43106e79c296feaad3ad.xml
+[now-sdk] WARN: Record "sys_scope_privilege.1d1694b7837c43106e79c296feaad36a" is defined 2 times in the project:
+    1. src/fluent/generated/other/sys-scope-privilege/sys_scope_privilege_1d1694b7837c43106e79c296feaad36a.now.ts:3
+    2. metadata/update/sys_scope_privilege_1d1694b7837c43106e79c296feaad36a.xml
+[now-sdk] WARN: Record "sys_properties.db759ae7bd514b7099f9ad971c7132bd" is defined 2 times in the project:
+    1. src/fluent/generated/properties/system-property/sys_properties_db759ae7bd514b7099f9ad971c7132bd.now.ts:3
+    2. metadata/update/sys_properties_db759ae7bd514b7099f9ad971c7132bd.xml
+[now-sdk] WARN: Record "sys_properties.d8efaaa2d45f43558d55414c8ed067e8" is defined 2 times in the project:
+    1. src/fluent/generated/properties/system-property/sys_properties_d8efaaa2d45f43558d55414c8ed067e8.now.ts:3
+    2. metadata/update/sys_properties_d8efaaa2d45f43558d55414c8ed067e8.xml
+[now-sdk] WARN: Record "sys_properties.99ed06789eb248678c5d4e6c31564018" is defined 2 times in the project:
+    1. src/fluent/generated/properties/system-property/sys_properties_99ed06789eb248678c5d4e6c31564018.now.ts:3
+    2. metadata/update/sys_properties_99ed06789eb248678c5d4e6c31564018.xml
+[now-sdk] WARN: Record "sys_properties.8d2e251d2fea42eca3a65e0b915a9694" is defined 2 times in the project:
+    1. src/fluent/generated/properties/system-property/sys_properties_8d2e251d2fea42eca3a65e0b915a9694.now.ts:3
+    2. metadata/update/sys_properties_8d2e251d2fea42eca3a65e0b915a9694.xml
+[now-sdk] WARN: Record "sys_properties.636e504a599b4d62b44417cc300d9def" is defined 2 times in the project:
+    1. src/fluent/generated/properties/system-property/sys_properties_636e504a599b4d62b44417cc300d9def.now.ts:3
+    2. metadata/update/sys_properties_636e504a599b4d62b44417cc300d9def.xml
+[now-sdk] WARN: Record "sys_properties.51e08d52f4054430bee8d41c899d758b" is defined 2 times in the project:
+    1. src/fluent/generated/properties/system-property/sys_properties_51e08d52f4054430bee8d41c899d758b.now.ts:3
+    2. metadata/update/sys_properties_51e08d52f4054430bee8d41c899d758b.xml
+[now-sdk] WARN: Record "sys_properties.17ee484e46384b31b3010d1942fb224e" is defined 2 times in the project:
+    1. src/fluent/generated/properties/system-property/sys_properties_17ee484e46384b31b3010d1942fb224e.now.ts:3
+    2. metadata/update/sys_properties_17ee484e46384b31b3010d1942fb224e.xml
+[now-sdk] WARN: Record "sys_kmf_module_key_policy.7d1c1fe7837443106e79c296feaad30d" is defined 2 times in the project:
+    1. src/fluent/generated/other/sys-kmf-module-key-policy/sys_kmf_module_key_policy_7d1c1fe7837443106e79c296feaad30d.now.ts:3
+    2. metadata/update/sys_kmf_module_key_policy_7d1c1fe7837443106e79c296feaad30d.xml
+[now-sdk] WARN: Record "sys_documentation.cf0cba05481241c58a7609274f57b027" is defined 2 times in the project:
+    1. src/fluent/generated/data/table/sys_db_object_90c1236783b443106e79c296feaad312.now.ts:46
+    2. metadata/update/sys_documentation_x_680668_snow_as_0_prompt_value_en.xml
+[now-sdk] WARN: Record "sys_documentation.3119191d27a043bc8627c5054f0d97ef" is defined 2 times in the project:
+    1. src/fluent/generated/data/table/sys_db_object_90c1236783b443106e79c296feaad312.now.ts:53
+    2. metadata/update/sys_documentation_x_680668_snow_as_0_prompt_record_data_en.xml
+[now-sdk] WARN: Record "sys_documentation.91b0b4c39d274e47bd5028e220b0fd40" is defined 2 times in the project:
+    1. src/fluent/generated/data/table/sys_db_object_90c1236783b443106e79c296feaad312.now.ts:38
+    2. metadata/update/sys_documentation_x_680668_snow_as_0_prompt_prompt_en.xml
+[now-sdk] WARN: Record "sys_documentation.b7e3ebc6b2f940a689e75a2785722ae1" is defined 2 times in the project:
+    1. src/fluent/generated/data/table/sys_db_object_90c1236783b443106e79c296feaad312.now.ts:20
+    2. metadata/update/sys_documentation_x_680668_snow_as_0_prompt_payload_en.xml
+[now-sdk] WARN: Record "sys_documentation.566d19148e35441aa42ac227161a0ba7" is defined 2 times in the project:
+    1. src/fluent/generated/data/table/sys_db_object_90c1236783b443106e79c296feaad312.now.ts:13
+    2. metadata/update/sys_documentation_x_680668_snow_as_0_prompt_llm_en.xml
+[now-sdk] WARN: Record "sys_documentation.8c8da52093824a1eac51db170821adb6" is defined 2 times in the project:
+    1. src/fluent/generated/data/table/sys_db_object_90c1236783b443106e79c296feaad312.now.ts:31
+    2. metadata/update/sys_documentation_x_680668_snow_as_0_prompt_key_en.xml
+[now-sdk] WARN: Record "sys_documentation.d0c1236783b443106e79c296feaad320" is defined 2 times in the project:
+    1. src/fluent/generated/data/table/sys_db_object_90c1236783b443106e79c296feaad312.now.ts:3
+    2. metadata/update/sys_documentation_x_680668_snow_as_0_prompt__en.xml
+[now-sdk] WARN: Record "sys_documentation.89535babe28b40dc954a26a4de7dbc85" is defined 2 times in the project:
+    1. src/fluent/generated/data/table/incident.now.ts:21
+    2. metadata/update/sys_documentation_incident_x_680668_snow_as_0_u_ai_summary_en.xml
+[now-sdk] WARN: Record "sys_dictionary.e1a0d1cd8d20415f857ca3491045da3d" is defined 2 times in the project:
+    1. src/fluent/generated/data/table/sys_db_object_90c1236783b443106e79c296feaad312.now.ts:46
+    2. metadata/update/sys_dictionary_x_680668_snow_as_0_prompt_value.xml
+[now-sdk] WARN: Record "sys_dictionary.f19da3c96f0641d2a2d1ba00cd23078c" is defined 2 times in the project:
+    1. src/fluent/generated/data/table/sys_db_object_90c1236783b443106e79c296feaad312.now.ts:53
+    2. metadata/update/sys_dictionary_x_680668_snow_as_0_prompt_record_data.xml
+[now-sdk] WARN: Record "sys_dictionary.4a74695ee3d7473f9df5a370e4f88235" is defined 2 times in the project:
+    1. src/fluent/generated/data/table/sys_db_object_90c1236783b443106e79c296feaad312.now.ts:38
+    2. metadata/update/sys_dictionary_x_680668_snow_as_0_prompt_prompt.xml
+[now-sdk] WARN: Record "sys_dictionary.0e810faf3ff44e3eb4524a0e46106889" is defined 2 times in the project:
+    1. src/fluent/generated/data/table/sys_db_object_90c1236783b443106e79c296feaad312.now.ts:20
+    2. metadata/update/sys_dictionary_x_680668_snow_as_0_prompt_payload.xml
+[now-sdk] WARN: Record "sys_dictionary.ab93e34005904176a9b2a8b1e50d1bee" is defined 2 times in the project:
+    1. src/fluent/generated/data/table/sys_db_object_90c1236783b443106e79c296feaad312.now.ts:3
+    2. metadata/update/sys_dictionary_x_680668_snow_as_0_prompt_null.xml
+[now-sdk] WARN: Record "sys_dictionary.5b669c2d76ed4ccdaefd33b422755fd2" is defined 2 times in the project:
+    1. src/fluent/generated/data/table/sys_db_object_90c1236783b443106e79c296feaad312.now.ts:13
+    2. metadata/update/sys_dictionary_x_680668_snow_as_0_prompt_llm.xml
+[now-sdk] WARN: Record "sys_dictionary.1f74b4bfae32426b8a1971794c03f4f3" is defined 2 times in the project:
+    1. src/fluent/generated/data/table/sys_db_object_90c1236783b443106e79c296feaad312.now.ts:31
+    2. metadata/update/sys_dictionary_x_680668_snow_as_0_prompt_key.xml
+[now-sdk] WARN: Record "sys_dictionary.8ee2054c1fa04dcfab2f283f0f249449" is defined 2 times in the project:
+    1. src/fluent/generated/data/table/incident.now.ts:21
+    2. metadata/update/sys_dictionary_incident_x_680668_snow_as_0_u_ai_summary.xml
+[now-sdk] WARN: Record "sys_db_object.954e61fbf15341e8a7acbe363eee2fe7" is defined 2 times in the project:
+    1. src/fluent/generated/data/table/sys_db_object_90c1236783b443106e79c296feaad312.now.ts:3
+    2. metadata/update/sys_db_object_90c1236783b443106e79c296feaad312.xml
+[now-sdk] WARN: Record "sys_app_module.5fbf6520323c4fcdb1259d91886abc87" is defined 2 times in the project:
+    1. src/fluent/generated/user-interface/module/sys_app_module_5fbf6520323c4fcdb1259d91886abc87.now.ts:3
+    2. metadata/update/sys_app_module_5fbf6520323c4fcdb1259d91886abc87.xml
+[now-sdk] WARN: Record "sys_app_info.7f8d1beb837443106e79c296feaad3fc" is defined 2 times in the project:
+    1. src/fluent/generated/other/sys-app-info/sys_app_info_7f8d1beb837443106e79c296feaad3fc.now.ts:3
+    2. metadata/update/sys_app_info_7f8d1beb837443106e79c296feaad3fc.xml
+[now-sdk] WARN: Record "sys_app_application.9eb40b9eb35d42ef964b524f6427fe95" is defined 2 times in the project:
+    1. src/fluent/generated/user-interface/application-menu/sys_app_application_9eb40b9eb35d42ef964b524f6427fe95.now.ts:3
+    2. metadata/update/sys_app_application_9eb40b9eb35d42ef964b524f6427fe95.xml
+[now-sdk] WARN: Record "sys_db_object.3bae4842c6aa420490377d4968d4058e" is defined 2 times in the project:
+    1. src/fluent/generated/data/table/incident.now.ts:3
+    2. metadata/dictionary/incident.xml
+[now-sdk] WARN: Record "sys_dictionary.522cf556066b492492a5de58077b606d" is defined 2 times in the project:
+    1. src/fluent/generated/data/table/incident.now.ts:3
+    2. metadata/dictionary/incident.xml
+[now-sdk] WARN: Total of 138 conflict(s) found. The last entry from each conflict will take precedence.
+[now-sdk] WARN: Fixed package and version in sys_app output file: dist/app/sys_app_ee6122af833003106e79c296feaad306.xml
+This is likely due to a static sys_app XML file in the metadata directory. It is recommended to remove this file and allow the build system to generate one.
+[now-sdk] Build completed successfully

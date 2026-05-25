@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_form_section">
+    <sys_ui_form_section action="INSERT_OR_UPDATE">
+        <position>3</position>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2024-03-10 21:42:25</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>006cd72243b042508ade1febb7b8f23a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_ui_form display_value="incident">8afc98dc531121102f10ddeeff7b1257</sys_ui_form>
+        <sys_ui_section display_value="Summary Lookup">4c6cd72243b042508ade1febb7b8f235</sys_ui_section>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-21 12:00:00</sys_updated_on>
+    </sys_ui_form_section>
+</record_update>

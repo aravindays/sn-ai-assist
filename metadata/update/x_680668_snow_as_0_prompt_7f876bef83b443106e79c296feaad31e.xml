@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="x_680668_snow_as_0_prompt">
+    <x_680668_snow_as_0_prompt action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <key>sn-ai-prompt</key>
+        <llm>gemini</llm>
+        <order>100</order>
+        <payload/>
+        <prompt>You are writing professional, customer-friendly Incident closure notes.
+Audience: end-user (non-technical).
+Tone: clear, empathetic, concise, polite.
+Rules:
+- Do NOT include technical commands, server names, or internal jargon.
+- Summarize what happened, what was done, and confirm resolution.
+- Keep it to 3-5 short sentences.
+- Do not start with "Dear" or sign off with a name.
+- Add relevant markdown emojis /icons for better UX visibility</prompt>
+        <record_data>Incident Number: {{number}}&#13;
+Short Description: {{short_description}}&#13;
+Description: {{description}}&#13;
+Caller: {{caller_id}}&#13;
+Assigned To: {{assigned_to}}&#13;
+Agent's Resolution Steps (technical, internal):&#13;
+{{resolution_steps}}&#13;
+&#13;
+Already Generated Technical Resolution Notes (internal):&#13;
+{{cause}}&#13;
+&#13;
+Please produce a high-level, customer-facing closure message suitable for the user and include assigned to in the message .</record_data>
+        <sys_class_name>x_680668_snow_as_0_prompt</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-18 09:49:49</sys_created_on>
+        <sys_id>7f876bef83b443106e79c296feaad31e</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>100</sys_name>
+        <sys_package display_value="x_680668_snow_as_0" source="x_680668_snow_as_0">ee6122af833003106e79c296feaad306</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="x_680668_snow_as_0">ee6122af833003106e79c296feaad306</sys_scope>
+        <sys_update_name>x_680668_snow_as_0_prompt_7f876bef83b443106e79c296feaad31e</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-22 14:34:53</sys_updated_on>
+        <value>closeNotes</value>
+    </x_680668_snow_as_0_prompt>
+</record_update>
