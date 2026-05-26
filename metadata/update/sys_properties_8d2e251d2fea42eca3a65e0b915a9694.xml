@@ -20,7 +20,7 @@
         <sys_updated_by>admin</sys_updated_by>
         <sys_updated_on>2026-05-18 11:06:58</sys_updated_on>
         <type>string</type>
-        <value>AIzaSyDYza57X3g9qxTaOASMvNtnBSoUc44y734</value>
+        <value>YOUR LLM API KEY</value>
         <write_roles>admin</write_roles>
     </sys_properties>
     <sys_translated_text action="delete_multiple" query="documentkey=8d2e251d2fea42eca3a65e0b915a9694"/>
